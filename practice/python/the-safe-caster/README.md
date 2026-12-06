@@ -2,7 +2,7 @@
 
 *Type conversion is easy, until it is not.*
 
-[Python · Easy · on DataDriven](https://datadriven.io/problems/the_safe_caster)
+[Python · Medium · on DataDriven](https://datadriven.io/problems/the_safe_caster)
 
 ## How it went
 
