@@ -15,7 +15,7 @@ Scored work from [DataDriven](https://datadriven.io/u/steady_bear_8116), committ
 | [February 2024 Signups](./practice/sql/february-year-2-signups) | SQL | Medium | 2026-08-20 |
 | [iOS Sessions by Device Type](./practice/sql/ios-sessions-by-device-type) | SQL | Easy | 2026-08-20 |
 | [Session Logins Dec 13 to 19](./practice/sql/session-logins-dec-13-to-19) | SQL | Easy | 2026-08-19 |
-| [Active API Tokens](./practice/sql/active-api-tokens) | SQL | Easy | 2026-08-19 |
+| [Keys That Turned](./practice/sql/keys-that-turned) | SQL | Easy | 2026-08-19 |
 | [Where the Fleet Lives](./practice/sql/where-the-fleet-lives) | SQL | Hard | 2026-08-19 |
 | [Good Enough to Ship](./practice/sql/good-enough-to-ship) | SQL | Medium | 2026-08-19 |
 | [A Low Bar](./practice/sql/a-low-bar) | SQL | Easy | 2026-08-19 |
