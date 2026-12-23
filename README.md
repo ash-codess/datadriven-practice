@@ -19,7 +19,7 @@ Scored work from [DataDriven](https://datadriven.io/u/steady_bear_8116), committ
 | [Where the Fleet Lives](./practice/sql/where-the-fleet-lives) | SQL | Hard | 2026-08-19 |
 | [Good Enough to Ship](./practice/sql/good-enough-to-ship) | SQL | Medium | 2026-08-19 |
 | [A Low Bar](./practice/sql/a-low-bar) | SQL | Easy | 2026-08-19 |
-| [Suspected Bot Sessions](./practice/sql/suspected-bot-sessions) | SQL | Medium | 2026-08-19 |
+| [Gone in Seconds](./practice/sql/gone-in-seconds) | SQL | Medium | 2026-08-19 |
 
 <!-- datadriven:index:end -->
 
