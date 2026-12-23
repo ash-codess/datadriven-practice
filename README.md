@@ -18,7 +18,7 @@ Scored work from [DataDriven](https://datadriven.io/u/steady_bear_8116), committ
 | [Active API Tokens](./practice/sql/active-api-tokens) | SQL | Easy | 2026-08-19 |
 | [Where the Fleet Lives](./practice/sql/where-the-fleet-lives) | SQL | Hard | 2026-08-19 |
 | [Top Performing Models](./practice/sql/top-performing-models) | SQL | Medium | 2026-08-19 |
-| [Cheapest Cost Per Region](./practice/sql/cheapest-cost-per-region) | SQL | Easy | 2026-08-19 |
+| [A Low Bar](./practice/sql/a-low-bar) | SQL | Easy | 2026-08-19 |
 | [Suspected Bot Sessions](./practice/sql/suspected-bot-sessions) | SQL | Medium | 2026-08-19 |
 
 <!-- datadriven:index:end -->
