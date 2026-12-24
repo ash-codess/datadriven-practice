@@ -13,7 +13,7 @@ Scored work from [DataDriven](https://datadriven.io/u/steady_bear_8116), committ
 | [Validate Email](./practice/python/validate-email) | Python | Medium | 2026-08-20 |
 | [The First Encounter](./practice/python/the-first-encounter) | Python | Easy | 2026-08-20 |
 | [February 2024 Signups](./practice/sql/february-year-2-signups) | SQL | Medium | 2026-08-20 |
-| [iOS Sessions by Device Type](./practice/sql/ios-sessions-by-device-type) | SQL | Easy | 2026-08-20 |
+| [The Pocket Vote](./practice/sql/the-pocket-vote) | SQL | Easy | 2026-08-20 |
 | [The Flagged Months](./practice/sql/the-flagged-months) | SQL | Easy | 2026-08-19 |
 | [Keys That Turned](./practice/sql/keys-that-turned) | SQL | Easy | 2026-08-19 |
 | [Where the Fleet Lives](./practice/sql/where-the-fleet-lives) | SQL | Hard | 2026-08-19 |
