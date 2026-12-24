@@ -10,7 +10,7 @@ Scored work from [DataDriven](https://datadriven.io/u/steady_bear_8116), committ
 |---|---|---|---|
 | [Bronze Medal](./practice/sql/bronze-medal) | SQL | Medium | 2026-10-12 |
 | [The Safe Caster](./practice/python/the-safe-caster) | Python | Medium | 2026-08-20 |
-| [Validate Email](./practice/python/validate-email) | Python | Medium | 2026-08-20 |
+| [Return to Sender](./practice/python/return-to-sender) | Python | Medium | 2026-08-20 |
 | [The First Encounter](./practice/python/the-first-encounter) | Python | Easy | 2026-08-20 |
 | [February 2024 Signups](./practice/sql/february-year-2-signups) | SQL | Medium | 2026-08-20 |
 | [The Pocket Vote](./practice/sql/the-pocket-vote) | SQL | Easy | 2026-08-20 |
