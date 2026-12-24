@@ -1,8 +1,8 @@
-# The Safe Caster
+# Flexible Principles
 
-*Type conversion is easy, until it is not.*
+*Our values change on request*
 
-[Python · Medium · on DataDriven](https://datadriven.io/problems/the_safe_caster)
+[Python · Medium · on DataDriven](https://datadriven.io/problems/flexible_principles)
 
 ## How it went
 
